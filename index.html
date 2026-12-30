@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0b0b19"><title>Cérénité Blablabla — BNN24</title>
 <style>
-:root{color-scheme:dark;font-family:system-ui,-apple-system,sans-serif}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% 40%,#252044 0%,#111226 48%,#080a15 100%);color:#f5efff;min-height:100dvh}.app{min-height:100dvh;display:flex;flex-direction:column;align-items:center;padding:env(safe-area-inset-top) 20px calc(env(safe-area-inset-bottom) + 22px)}header{width:100%;max-width:600px;display:flex;justify-content:space-between;align-items:center;padding:22px 0;font-size:12px;letter-spacing:.15em;color:#aaa5c7}header b{color:#72e4f0}main{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:25px;width:100%;max-width:600px}.orb{width:min(60vw,230px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f0d8ff 0%,#bba4ec 18%,#7772cd 42%,#3a327f 66%,#161735 80%);box-shadow:0 0 45px #8e72dd55,0 0 100px #4bcbd522;animation:breathe 5s ease-in-out infinite;transition:filter .2s}.orb.speaking{animation:breathe 1.2s ease-in-out infinite;filter:brightness(1.25)}.orb.listening{box-shadow:0 0 65px #52dbe5aa,0 0 130px #52dbe544} @keyframes breathe{50%{transform:scale(1.07)}}.line{height:5.1em;min-height:5.1em;overflow:hidden;max-width:440px;width:100%;display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.55;font-size:clamp(17px,4.5vw,22px);font-weight:300;}.line .caption{max-width:100%;display:block;text-rendering:optimizeLegibility}.hint{text-align:center;color:#aca7c8;font-size:13px;min-height:20px}footer{display:flex;flex-direction:column;align-items:center;gap:12px;width:100%;max-width:520px}.avatar{width:80px;height:80px;border-radius:50%;border:2px solid #b477d5;background:radial-gradient(circle at 40% 25%,#39c8d3,#44295f 65%,#130d27);box-shadow:0 0 25px #ad5acb55;display:grid;place-items:center;color:#fff;font-size:27px;cursor:pointer}.avatar:focus-visible,button:focus-visible{outline:3px solid #8ee9ee;outline-offset:3px}.avatar[aria-pressed=true]{border-color:#66f0ec;box-shadow:0 0 30px #60ecee88}.controls{display:flex;align-items:center;gap:14px;justify-content:center;flex-wrap:wrap}button{font:inherit} .small{background:transparent;color:#bcb5d4;border:1px solid #56506c;border-radius:22px;padding:9px 13px;cursor:pointer}.inputbar{display:flex;gap:8px;width:100%;margin-top:8px}.inputbar input{flex:1;min-width:0;border:1px solid #595171;border-radius:22px;padding:12px 16px;background:#1a1930;color:white;font:inherit}.inputbar button{border:0;border-radius:22px;background:#7861b2;color:white;padding:10px 17px;cursor:pointer}.release{font-size:11px;color:#aaa5c7;text-align:center;letter-spacing:.04em}.note{font-size:11px;color:#88829f;text-align:center;max-width:440px;line-height:1.5}
+:root{color-scheme:dark;font-family:system-ui,-apple-system,sans-serif}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% 40%,#252044 0%,#111226 48%,#080a15 100%);color:#f5efff;min-height:100dvh}.app{min-height:100dvh;display:flex;flex-direction:column;align-items:center;padding:env(safe-area-inset-top) 20px calc(env(safe-area-inset-bottom) + 22px)}header{width:100%;max-width:600px;display:flex;justify-content:space-between;align-items:center;padding:22px 0;font-size:12px;letter-spacing:.15em;color:#aaa5c7}header b{color:#72e4f0}main{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:25px;width:100%;max-width:600px}.orb{width:min(60vw,230px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f0d8ff 0%,#bba4ec 18%,#7772cd 42%,#3a327f 66%,#161735 80%);box-shadow:0 0 45px #8e72dd55,0 0 100px #4bcbd522;animation:breathe 5s ease-in-out infinite;transition:filter .2s}.orb.speaking{animation:breathe 1.2s ease-in-out infinite;filter:brightness(1.25)}.orb.listening{box-shadow:0 0 65px #52dbe5aa,0 0 130px #52dbe544} @keyframes breathe{50%{transform:scale(1.07)}}.line{height:5.1em;min-height:5.1em;overflow:hidden;max-width:440px;width:100%;display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.55;font-size:clamp(17px,4.5vw,22px);font-weight:300;}.line .caption{max-width:100%;display:block;text-rendering:optimizeLegibility}.line.transcript{display:block;overflow-y:auto;overscroll-behavior:contain;align-content:center;padding:0 6px}.hint{text-align:center;color:#aca7c8;font-size:13px;min-height:20px}footer{display:flex;flex-direction:column;align-items:center;gap:12px;width:100%;max-width:520px}.avatar{width:80px;height:80px;border-radius:50%;border:2px solid #b477d5;background:radial-gradient(circle at 40% 25%,#39c8d3,#44295f 65%,#130d27);box-shadow:0 0 25px #ad5acb55;display:grid;place-items:center;color:#fff;font-size:27px;cursor:pointer}.avatar:focus-visible,button:focus-visible{outline:3px solid #8ee9ee;outline-offset:3px}.avatar[aria-pressed=true]{border-color:#66f0ec;box-shadow:0 0 30px #60ecee88}.controls{display:flex;align-items:center;gap:14px;justify-content:center;flex-wrap:wrap}button{font:inherit} .small{background:transparent;color:#bcb5d4;border:1px solid #56506c;border-radius:22px;padding:9px 13px;cursor:pointer}.inputbar{display:flex;gap:8px;width:100%;margin-top:8px}.inputbar input{flex:1;min-width:0;border:1px solid #595171;border-radius:22px;padding:12px 16px;background:#1a1930;color:white;font:inherit}.inputbar button{border:0;border-radius:22px;background:#7861b2;color:white;padding:10px 17px;cursor:pointer}.release{font-size:11px;color:#aaa5c7;text-align:center;letter-spacing:.04em}.note{font-size:11px;color:#88829f;text-align:center;max-width:440px;line-height:1.5}
 </style></head><body><div class="app"><header><span><b>BNN24</b> · LIVE FROM MY BRAIN</span><span>FEUCH LAB</span></header><main><div id="orb" class="orb" aria-hidden="true"></div><div class="line" id="reply" aria-live="polite">Bonsoir, je suis Cérénité Blablabla. Qu'est-ce qui traverse ton ciel aujourd'hui ?</div><div class="hint" id="status" role="status">Appuie sur mon portrait pour parler.</div></main><footer><button class="avatar" id="mic" aria-label="Parler à Cérénité" aria-pressed="false">✧</button><div class="controls"><button class="small" id="config">Connecter Mistral</button><button class="small" id="voxtralTest">Tester voix Voxtral</button><button class="small" id="voicePick">Changer de voix</button><button class="small" id="mute">Couper la voix</button><button class="small" id="stop">Arrêter</button></div><form class="inputbar" id="form"><input id="message" autocomplete="off" aria-label="Écrire à Cérénité" placeholder="Ou écris-moi quelques mots…"><button type="submit">Envoyer</button></form><div class="release" id="release">Interface v1.1.0 · Moteur : non vérifié</div><div class="note">Conversation Mistral via Publisher après connexion privée. Mode local de secours. Ce n'est pas un dispositif médical ni une thérapie.</div></footer></div>
 <script>
 const reply=document.querySelector('#reply'),status=document.querySelector('#status'),orb=document.querySelector('#orb'),mic=document.querySelector('#mic'),mute=document.querySelector('#mute'),stop=document.querySelector('#stop'),form=document.querySelector('#form'),message=document.querySelector('#message');
@@ -41,37 +41,57 @@ function selectVoice(){
  speak("Bonsoir ! Ici Cérénité Blablabla. Comment trouvez-vous ma nouvelle voix ?");
 }
 document.querySelector('#voicePick').addEventListener('click',selectVoice);
-let sampleAudio=null,voiceTestBusy=false;
-document.querySelector('#voxtralTest').addEventListener('click',async()=>{
- const button=document.querySelector('#voxtralTest');
- if(voiceTestBusy)return;
+let sampleAudio=null,voiceTestController=null;
+const voiceTestButton=document.querySelector('#voxtralTest');
+function releaseSample(){
+ if(!sampleAudio)return;
+ const audio=sampleAudio;sampleAudio=null;
+ audio.onended=audio.onerror=audio.onplay=null;
+ audio.pause();if(audio.dataset.url){URL.revokeObjectURL(audio.dataset.url);audio.dataset.url=""}
+ orb.classList.remove('speaking');
+}
+function cancelVoiceTest(){
+ if(voiceTestController){voiceTestController.abort();voiceTestController=null}
+ voiceTestButton.disabled=false;voiceTestButton.textContent="Tester voix Voxtral";
+ releaseSample();
+}
+voiceTestButton.addEventListener('click',async()=>{
+ if(voiceTestController)return;
+ if(!voiceOn){setStatus("Active la voix avant l’essai Voxtral.");return}
  if(!code){setStatus("Connecte d'abord Mistral avec ton code privé.");return}
- voiceTestBusy=true;button.disabled=true;button.textContent="Génération…";
- const controller=new AbortController();const timeout=setTimeout(()=>controller.abort(),30000);
+ const controller=new AbortController();voiceTestController=controller;
+ voiceTestButton.disabled=true;voiceTestButton.textContent="Génération…";
+ const timeout=setTimeout(()=>controller.abort(),30000);
  try{
   const res=await fetch("https://blacklace-publisher-worker.benoitlubert.workers.dev/api/cerenite/voice-test",{
    method:"POST",headers:{"Content-Type":"application/json","X-Cerenite-Access":code},body:"{}",signal:controller.signal
   });
   if(!res.ok){const detail=await res.json().catch(()=>({}));const diagnostic=[detail.error,detail.upstreamStatus?("Mistral HTTP "+detail.upstreamStatus):"",Array.isArray(detail.responseFields)?("Champs : "+detail.responseFields.join(", ")): ""].filter(Boolean).join(" / ");throw Error("HTTP "+res.status+(diagnostic?" — "+diagnostic:""))}
   const data=await res.json();
+  if(voiceTestController!==controller||controller.signal.aborted||!voiceOn)return;
   if(typeof data.audio_data!=="string")throw Error("Audio absent");
   const raw=atob(data.audio_data);const bytes=new Uint8Array(raw.length);
   for(let i=0;i<raw.length;i++)bytes[i]=raw.charCodeAt(i);
   const url=URL.createObjectURL(new Blob([bytes],{type:"audio/mpeg"}));
-  if(sampleAudio){sampleAudio.pause();if(sampleAudio.dataset.url)URL.revokeObjectURL(sampleAudio.dataset.url)}
-  if('speechSynthesis' in window)speechSynthesis.cancel();
-  stopCaptions();sampleAudio=new Audio(url);sampleAudio.dataset.url=url;
-  sampleAudio.onended=()=>{orb.classList.remove('speaking');URL.revokeObjectURL(url);sampleAudio.dataset.url=""};
-  sampleAudio.onerror=()=>{orb.classList.remove('speaking');setStatus("Lecture MP3 indisponible.")};
-  sampleAudio.onplay=()=>orb.classList.add('speaking');
-  await sampleAudio.play();setStatus("Essai Voxtral — voice_589.");
- }catch(e){setStatus("Essai Voxtral indisponible : "+(e.name==="AbortError"?"délai dépassé":e.message)+". Aucun nouvel essai automatique.")}
- finally{clearTimeout(timeout);voiceTestBusy=false;button.disabled=false;button.textContent="Tester voix Voxtral"}
+  releaseSample();
+  stopCaptions();if('speechSynthesis' in window)speechSynthesis.cancel();
+  const audio=new Audio(url);sampleAudio=audio;audio.dataset.url=url;
+  audio.onended=()=>{if(sampleAudio===audio)releaseSample()};
+  audio.onerror=()=>{if(sampleAudio===audio){releaseSample();setStatus("Lecture MP3 indisponible.")}};
+  audio.onplay=()=>{if(sampleAudio===audio&&voiceOn)orb.classList.add('speaking')};
+  await audio.play();if(voiceTestController===controller&&sampleAudio===audio&&!controller.signal.aborted)setStatus("Essai Voxtral — voice_589.");
+ }catch(e){if(voiceTestController===controller){releaseSample();setStatus("Essai Voxtral indisponible : "+(e.name==="AbortError"?"délai dépassé":e.message)+". Aucun nouvel essai automatique.")}}
+ finally{clearTimeout(timeout);if(voiceTestController===controller){voiceTestController=null;voiceTestButton.disabled=false;voiceTestButton.textContent="Tester voix Voxtral"}}
 });
 
 if('speechSynthesis' in window){speechSynthesis.addEventListener('voiceschanged',()=>{if(selectedVoiceURI&&!frenchVoices().some(v=>v.voiceURI===selectedVoiceURI))selectedVoiceURI=""})}
 function stopCaptions(){captionRun++;lastCaption="";if(captionTimer!==null){clearInterval(captionTimer);captionTimer=null}}
-let captionElement=null,lastCaption="";
+let captionElement=null,lastCaption="",lastSpoken="";
+function showTranscript(text){
+ stopCaptions();captionElement=null;reply.classList.add('transcript');
+ reply.replaceChildren();reply.textContent=text;reply.scrollTop=0;
+ orb.classList.remove('speaking');
+}
 function showCaption(text,position){
  const cut=Math.max(0,Math.min(text.length,position));
  const end = cut===text.length ? cut : Math.max(0,text.lastIndexOf(" ",cut));
@@ -89,7 +109,7 @@ function showCaption(text,position){
  captionElement.textContent=visible;
 }
 function animateCaptions(text,utterance){
- stopCaptions();const run=captionRun;
+ stopCaptions();reply.classList.remove('transcript');captionElement=null;reply.replaceChildren();const run=captionRun;
  const duration=Math.max(1800,text.length*68/Math.max(.5,utterance.rate));
  const started=performance.now();let boundary=-1;
  showCaption(text,0);
@@ -100,13 +120,14 @@ function animateCaptions(text,utterance){
   const elapsed=performance.now()-started;
   showCaption(text,Math.min(text.length,Math.floor(text.length*elapsed/duration)));
  },90);
- utterance.onend=()=>{if(run!==captionRun)return;stopCaptions();showCaption(text,text.length);orb.classList.remove('speaking')};
- utterance.onerror=()=>{if(run!==captionRun)return;stopCaptions();showCaption(text,text.length);orb.classList.remove('speaking')};
+ utterance.onend=()=>{if(run!==captionRun)return;showTranscript(text)};
+ utterance.onerror=()=>{if(run!==captionRun)return;showTranscript(text)};
 }
 function speak(text){
  const spoken=speechOnly(text);
  if(!spoken)return;
- if(!voiceOn||!('speechSynthesis' in window)){stopCaptions();showCaption(spoken,spoken.length);return}
+ lastSpoken=spoken;cancelVoiceTest();stopCaptions();
+ if(!voiceOn||!('speechSynthesis' in window)){showTranscript(spoken);return}
  speechSynthesis.cancel();
  const u=new SpeechSynthesisUtterance(spoken);u.lang='fr-FR';
  const chosen=frenchVoices().find(v=>v.voiceURI===selectedVoiceURI);
@@ -124,22 +145,22 @@ stopCaptions();reply.textContent="…";setStatus("Cérénité réfléchit…");
 try{
 const res=await fetch(endpoint,{method:"POST",headers:{"Content-Type":"application/json","X-Cerenite-Access":code},body:JSON.stringify({message:t,history:history.slice(-10)}),signal:controller.signal});
 if(!res.ok)throw new Error("HTTP "+res.status);
-const data=await res.json();if(typeof data.reply!=="string")throw new Error("Réponse invalide");
+const data=await res.json();if(pending!==controller||controller.signal.aborted)return;if(typeof data.reply!=="string")throw new Error("Réponse invalide");
 const answer=data.reply.slice(0,1100);history.push({role:"user",content:t},{role:"assistant",content:answer});if(history.length>12)history.splice(0,history.length-12);
 document.querySelector("#release").textContent="Interface v1.1.0 · Moteur : "+(typeof data.release==="string"?("v"+data.release):"version non fournie");setStatus("Réponse Mistral.");speak(answer);pending=null;return;
-}catch(e){if(e.name==="AbortError")return;setStatus("Mistral indisponible, réponse locale.");}finally{if(pending===controller)pending=null}
+}catch(e){if(e.name==="AbortError"||pending!==controller||controller.signal.aborted)return;setStatus("Mistral indisponible, réponse locale.");}finally{if(pending===controller)pending=null}
 }
 const rule=rules.find(r=>r.test.test(t));const answer=choose(rule?rule.answers:other);speak(answer)
 }
 function reset(){active=false;mic.setAttribute('aria-pressed','false');orb.classList.remove('listening');}
 document.querySelector('#config').addEventListener('click',()=>{
 const c=prompt("Code privé CERENITE_ACCESS_CODE configuré dans Cloudflare (pas la clé API Mistral)");if(!c)return;
-code=c;history.length=0;setStatus("Cérénité connectée à Publisher. Envoie un message pour tester.");
+code=c;history.length=0;setStatus("Code enregistré pour cette session. Envoie un message pour vérifier la connexion.");
 });
 const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
 if(SR){recognition=new SR();recognition.lang='fr-FR';recognition.interimResults=false;recognition.maxAlternatives=1;recognition.onresult=e=>{reset();respond(e.results[0][0].transcript)};recognition.onerror=e=>{reset();setStatus(e.error==='not-allowed'?'Micro refusé : utilise le champ texte.':'Reconnaissance indisponible : utilise le champ texte.')};recognition.onend=()=>{if(active){reset();setStatus('Appuie pour reparler.')}}}
 mic.addEventListener('click',()=>{if(!recognition){setStatus('Reconnaissance vocale indisponible sur ce navigateur. Écris-moi ci-dessous.');message.focus();return}if(active){recognition.stop();reset();setStatus('Écoute arrêtée.');return}if('speechSynthesis' in window)speechSynthesis.cancel();try{recognition.start();active=true;mic.setAttribute('aria-pressed','true');orb.classList.add('listening');setStatus('Je t’écoute…')}catch(e){reset();setStatus('Micro indisponible. Utilise le texte.')}});
 form.addEventListener('submit',e=>{e.preventDefault();respond(message.value);message.value=''});
-mute.addEventListener('click',()=>{voiceOn=!voiceOn;mute.textContent=voiceOn?'Couper la voix':'Activer la voix';if(!voiceOn&&'speechSynthesis' in window){speechSynthesis.cancel();stopCaptions()}orb.classList.remove('speaking')});
-stop.addEventListener('click',()=>{if(pending)pending.abort();if(sampleAudio){sampleAudio.pause();if(sampleAudio.dataset.url)URL.revokeObjectURL(sampleAudio.dataset.url);sampleAudio=null}stopCaptions();history.length=0;if(active&&recognition)recognition.abort();reset();if('speechSynthesis' in window)speechSynthesis.cancel();orb.classList.remove('speaking');setStatus('À bientôt, voyageur des pensées.')});
+mute.addEventListener('click',()=>{voiceOn=!voiceOn;mute.textContent=voiceOn?'Couper la voix':'Activer la voix';if(!voiceOn){cancelVoiceTest();stopCaptions();if('speechSynthesis' in window)speechSynthesis.cancel();if(lastSpoken)showTranscript(lastSpoken)}orb.classList.remove('speaking')});
+stop.addEventListener('click',()=>{if(pending){pending.abort();pending=null}cancelVoiceTest();stopCaptions();history.length=0;if(active&&recognition)recognition.abort();reset();if('speechSynthesis' in window)speechSynthesis.cancel();orb.classList.remove('speaking');setStatus('À bientôt, voyageur des pensées.')});
 </script></body></html>
